@@ -1,13 +1,63 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>我的个人主页</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 浏览器标签页上的名字 -->
+  <title>我的学习书房</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>你好，欢迎来到我的个人网站！</h1>
-  <p>这是我用 GitHub Pages 免费搭建的第一个网页。</p>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <!-- 把“我的学习书房”改成你的网站名 -->
+      <a class="brand" href="./index.html"><span class="book-mark" aria-hidden="true"></span>我的学习书房</a>
+      <nav aria-label="主导航"><a href="#library">资料目录</a></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro" aria-labelledby="intro-heading">
+      <div>
+        <!-- 把下面的欢迎语和简介换成你自己的 -->
+        <h1 id="intro-heading">你好，欢迎来到<br>我的学习书房<span>。</span></h1>
+        <p class="description">这里收着我的数学讲义、练习和解题笔记。<br>挑一份感兴趣的资料，翻开看看吧。</p>
+      </div>
+      <div class="still-life" aria-hidden="true">
+        <div class="book book-green">讲义</div>
+        <div class="book book-gold">练习</div>
+        <div class="book book-rust">题解</div>
+        <div class="shelf"></div>
+      </div>
+    </section>
+
+    <section class="library" id="library" aria-labelledby="library-heading">
+      <h2 id="library-heading">资料目录</h2>
+      <ul class="documents">
+        <!-- 一行资料对应一份 PDF。href 是文件位置，strong 是标题，small 是简介。 -->
+        <li>
+          <a href="pdfs/note-1.pdf">
+            <span class="file-label">PDF</span>
+            <span class="entry"><strong>直线的斜率</strong><small>讲义 · 用两个点求一条直线的斜率。</small></span>
+            <span class="read">阅读</span>
+          </a>
+        </li>
+        <li>
+          <a href="pdfs/note-2.pdf">
+            <span class="file-label">PDF</span>
+            <span class="entry"><strong>斜率小练习</strong><small>练习 · 算一算上坡、下坡和竖直线的斜率。</small></span>
+            <span class="read">阅读</span>
+          </a>
+        </li>
+        <li>
+          <a href="pdfs/note-3.pdf">
+            <span class="file-label">PDF</span>
+            <span class="entry"><strong>练习参考解答</strong><small>题解 · 对照三道练习，核对每一步计算。</small></span>
+            <span class="read">阅读</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
 </body>
 </html>
-
